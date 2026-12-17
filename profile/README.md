@@ -1,27 +1,59 @@
-## Cinevia — your films belong to you
+<div align="center">
 
-<!-- BILD: Banner 1280×320 -->
+<a href="https://cinevia-app.github.io">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/cinevia-app/.github/main/assets/wortmarke-dunkel.svg">
+    <img src="https://raw.githubusercontent.com/cinevia-app/.github/main/assets/wortmarke-hell.svg" height="88" alt="Cinevia">
+  </picture>
+</a>
 
-Cinevia brings the films, Blu-rays and DVDs you own to Apple TV, iPhone, iPad and Mac, in full quality,
-from a small server at home. No account, no subscription, no tracking. Open source under Apache-2.0.
+### Your films belong to you.
 
-| Repository | What |
+Cinevia brings the films, Blu-rays and DVDs you own to **Apple&nbsp;TV, iPhone, iPad and Mac**, in full quality,
+from a small server at home on a **Raspberry&nbsp;Pi or any Linux machine**.<br>
+No account, no subscription, no tracking. Open source under Apache-2.0. Speaks MCP.
+
+[Website](https://cinevia-app.github.io) · [Support](https://juergenkoller.software/en/cinevia/support/) ·
+[Discussions](https://github.com/cinevia-app/cinevia/discussions) · [Deutsch](#deutsch)
+
+<img src="https://raw.githubusercontent.com/cinevia-app/.github/main/assets/geraete.jpg" width="820" alt="Cinevia on Apple TV, Mac, iPad and iPhone (demo mode, invented titles)">
+
+</div>
+
+### Three ways to start
+
+| | |
 |---|---|
-| [**cinevia**](https://github.com/cinevia-app/cinevia) | the server for Raspberry Pi and Linux, the open protocol, MCP |
-| [**cinevia-apple**](https://github.com/cinevia-app/cinevia-apple) | the apps for tvOS, iOS/iPadOS and macOS |
-| [**cinevia-setup**](https://github.com/cinevia-app/cinevia-setup) | local MCP server: your assistant explains, installs and pairs Cinevia |
-| [**cinevia-sichern**](https://github.com/cinevia-app/cinevia-sichern) | from the shelf to the archive: drives, backups, checks |
-| [**cinevia-app.github.io**](https://cinevia-app.github.io) | website |
+| **1 · Get the app** | Cinevia in the App Store: 4.99 €, one purchase for Apple TV, iPhone, iPad and Mac, no subscription. *Coming soon.* <!-- APP-STORE-LINK: https://apps.apple.com/app/id6846833034, ab 24.12.2026 eintragen --> Or [build it yourself](https://github.com/cinevia-app/cinevia-apple#build-it-yourself) with Xcode. |
+| **2 · Install the server** | One script on Raspberry Pi OS, Debian or Ubuntu (arm64/amd64), or Docker: [quick start](https://github.com/cinevia-app/cinevia#quick-start). Step by step for people: [set up the server](https://juergenkoller.software/en/cinevia/support/#server), [pair a device](https://juergenkoller.software/en/cinevia/support/#koppeln). |
+| **3 · Let your assistant do it** | `claude mcp add cinevia-setup -- npx -y github:cinevia-app/cinevia-setup`, then *"Install Cinevia on my Raspberry Pi."* [cinevia-setup](https://github.com/cinevia-app/cinevia-setup) checks, installs (dry run first) and pairs; the server itself speaks MCP ([how](https://github.com/cinevia-app/cinevia/blob/main/docs/mcp-einstieg.en.md)). Without an assistant everything works just the same. |
 
-**Get started:** install the server ([guide](https://github.com/cinevia-app/cinevia#install)), then get the
-app from the App Store <!-- APP-STORE-LINK --> or build it yourself.
+### Repositories
 
-**With an assistant:** Cinevia speaks MCP. Connect Claude, Codex or another assistant and it helps you
-install, run, report bugs and contribute ([how](https://github.com/cinevia-app/cinevia/blob/main/docs/mcp-einstieg.en.md)),
-even before there is a server ([cinevia-setup](https://github.com/cinevia-app/cinevia-setup)). Help for people: [support page](https://juergenkoller.software/en/cinevia/support/).
-Without an assistant everything works just the same.
+| | Repository | What | |
+|---|---|---|---|
+| <img src="https://raw.githubusercontent.com/cinevia-app/.github/main/assets/logo-64.png" width="28" alt=""> | [**cinevia**](https://github.com/cinevia-app/cinevia) | the server for Raspberry Pi and Linux, the open protocol, MCP | Swift · Linux · Docker |
+| <img src="https://raw.githubusercontent.com/cinevia-app/.github/main/assets/logo-64.png" width="28" alt=""> | [**cinevia-apple**](https://github.com/cinevia-app/cinevia-apple) | the apps for tvOS, iOS/iPadOS and macOS | Swift · SwiftUI |
+| <img src="https://raw.githubusercontent.com/cinevia-app/.github/main/assets/logo-64.png" width="28" alt=""> | [**cinevia-setup**](https://github.com/cinevia-app/cinevia-setup) | local MCP server: your assistant explains, installs and pairs Cinevia | TypeScript · MCP |
+| <img src="https://raw.githubusercontent.com/cinevia-app/.github/main/assets/logo-64.png" width="28" alt=""> | [**cinevia-sichern**](https://github.com/cinevia-app/cinevia-sichern) | from the shelf to the archive: drives, backups, checks | guide |
+| <img src="https://raw.githubusercontent.com/cinevia-app/.github/main/assets/logo-64.png" width="28" alt=""> | [**cinevia-app.github.io**](https://github.com/cinevia-app/cinevia-app.github.io) | the website [cinevia-app.github.io](https://cinevia-app.github.io) | HTML · CSS |
 
-**Deutsch:** Deine Filme gehören dir. Cinevia spielt deine eigenen Filme, Blu-rays und DVDs in voller
-Qualität auf Apple TV, iPhone, iPad und Mac, von einem kleinen Server zu Hause. Quelloffen, ohne Konto und Abo.
+### Get involved
 
-Made by [Jürgen Koller Software GmbH](https://juergenkoller.software).
+Bug reports, ideas and pull requests are welcome, from people and from people with assistants:
+[contributing](https://github.com/cinevia-app/.github/blob/main/CONTRIBUTING.md) ·
+[security](https://github.com/cinevia-app/.github/blob/main/SECURITY.md) ·
+[code of conduct](https://github.com/cinevia-app/.github/blob/main/CODE_OF_CONDUCT.md).
+
+---
+
+### Deutsch
+
+**Deine Filme gehören dir.** Cinevia spielt deine eigenen Filme, Blu-rays und DVDs in voller Qualität auf
+Apple TV, iPhone, iPad und Mac, von einem kleinen Server zu Hause (Raspberry Pi oder Linux). Quelloffen, ohne
+Konto und Abo. Drei Wege: App aus dem App Store (folgt in Kürze) oder selbst bauen ·
+[Server installieren](https://github.com/cinevia-app/cinevia/blob/main/docs/installation.md) ·
+von deinem KI-Assistenten einrichten lassen ([cinevia-setup](https://github.com/cinevia-app/cinevia-setup)).
+Hilfe: [Support-Seite](https://juergenkoller.software/cinevia/support/) · [Website](https://cinevia-app.github.io).
+
+<sub>Made by [Jürgen Koller Software GmbH](https://juergenkoller.software). Screenshots from the app's demo mode, all titles invented.</sub>

@@ -22,7 +22,7 @@ No account, no subscription, no tracking. Open source under Apache-2.0. Speaks M
 
 ### Three ways to start
 
-| | |
+| Way | How |
 |---|---|
 | **1 · Get the app** | Cinevia in the App Store: 4.99 €, one purchase for Apple TV, iPhone, iPad and Mac, no subscription. *Coming soon.* <!-- APP-STORE-LINK: https://apps.apple.com/app/id6846833034, ab 24.12.2026 eintragen --> Or [build it yourself](https://github.com/cinevia-app/cinevia-apple#build-it-yourself) with Xcode. |
 | **2 · Install the server** | One script on Raspberry Pi OS, Debian or Ubuntu (arm64/amd64), or Docker: [quick start](https://github.com/cinevia-app/cinevia#quick-start). Step by step for people: [set up the server](https://juergenkoller.software/en/cinevia/support/#server), [pair a device](https://juergenkoller.software/en/cinevia/support/#koppeln). |
@@ -30,7 +30,7 @@ No account, no subscription, no tracking. Open source under Apache-2.0. Speaks M
 
 ### Repositories
 
-| | Repository | What | |
+| | Repository | What | Made with |
 |---|---|---|---|
 | <img src="https://raw.githubusercontent.com/cinevia-app/.github/main/assets/logo-64.png" width="28" alt=""> | [**cinevia**](https://github.com/cinevia-app/cinevia) | the server for Raspberry Pi and Linux, the open protocol, MCP | Swift · Linux · Docker |
 | <img src="https://raw.githubusercontent.com/cinevia-app/.github/main/assets/logo-64.png" width="28" alt=""> | [**cinevia-apple**](https://github.com/cinevia-app/cinevia-apple) | the apps for tvOS, iOS/iPadOS and macOS | Swift · SwiftUI |

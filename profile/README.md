@@ -9,12 +9,18 @@
 
 ### Your films belong to you.
 
-Cinevia brings the films, Blu-rays and DVDs you own to **Apple&nbsp;TV, iPhone, iPad and Mac**, in full quality,
+Cinevia brings the films, Blu-rays and DVDs you own to Apple&nbsp;TV, iPhone, iPad and Mac, in full quality,
 from a small server at home on a **Raspberry&nbsp;Pi or any Linux machine**.<br>
 No account, no subscription, no tracking. Open source under Apache-2.0. Speaks MCP.
 
+**Apps for Apple&nbsp;TV (tvOS&nbsp;18) · iPhone (iOS&nbsp;18) · iPad (iPadOS&nbsp;18) · Mac (macOS&nbsp;15)**
+
 [Website](https://cinevia-app.github.io) · [Support](https://juergenkoller.software/en/cinevia/support/) ·
 [Discussions](https://github.com/cinevia-app/cinevia/discussions) · [Deutsch](#deutsch)
+
+<!-- APP-STORE-BADGE: ab 24.12.2026 einkommentieren (offizielles Apple-Badge, Link auf die App)
+<a href="https://apps.apple.com/app/id6846833034"><img src="https://raw.githubusercontent.com/cinevia-app/.github/main/assets/app-store-badge-en.svg" height="54" alt="Download on the App Store"></a>
+APP-STORE-BADGE -->
 
 <img src="https://raw.githubusercontent.com/cinevia-app/.github/main/assets/geraete.jpg" width="820" alt="Cinevia on Apple TV, Mac, iPad and iPhone (demo mode, invented titles)">
 
@@ -32,8 +38,8 @@ No account, no subscription, no tracking. Open source under Apache-2.0. Speaks M
 
 | | Repository | What | Made with |
 |---|---|---|---|
+| <img src="https://raw.githubusercontent.com/cinevia-app/.github/main/assets/logo-64.png" width="28" alt=""> | [**cinevia-apple**](https://github.com/cinevia-app/cinevia-apple) | the apps for Apple TV (tvOS 18), iPhone (iOS 18), iPad (iPadOS 18) and Mac (macOS 15) | Swift · SwiftUI |
 | <img src="https://raw.githubusercontent.com/cinevia-app/.github/main/assets/logo-64.png" width="28" alt=""> | [**cinevia**](https://github.com/cinevia-app/cinevia) | the server for Raspberry Pi and Linux, the open protocol, MCP | Swift · Linux · Docker |
-| <img src="https://raw.githubusercontent.com/cinevia-app/.github/main/assets/logo-64.png" width="28" alt=""> | [**cinevia-apple**](https://github.com/cinevia-app/cinevia-apple) | the apps for tvOS, iOS/iPadOS and macOS | Swift · SwiftUI |
 | <img src="https://raw.githubusercontent.com/cinevia-app/.github/main/assets/logo-64.png" width="28" alt=""> | [**cinevia-setup**](https://github.com/cinevia-app/cinevia-setup) | local MCP server: your assistant explains, installs and pairs Cinevia | TypeScript · MCP |
 | <img src="https://raw.githubusercontent.com/cinevia-app/.github/main/assets/logo-64.png" width="28" alt=""> | [**cinevia-sichern**](https://github.com/cinevia-app/cinevia-sichern) | from the shelf to the archive: drives, backups, checks | guide |
 | <img src="https://raw.githubusercontent.com/cinevia-app/.github/main/assets/logo-64.png" width="28" alt=""> | [**cinevia-app.github.io**](https://github.com/cinevia-app/cinevia-app.github.io) | the website [cinevia-app.github.io](https://cinevia-app.github.io) | HTML · CSS |
@@ -50,8 +56,8 @@ Bug reports, ideas and pull requests are welcome, from people and from people wi
 ### Deutsch
 
 **Deine Filme gehören dir.** Cinevia spielt deine eigenen Filme, Blu-rays und DVDs in voller Qualität auf
-Apple TV, iPhone, iPad und Mac, von einem kleinen Server zu Hause (Raspberry Pi oder Linux). Quelloffen, ohne
-Konto und Abo. Drei Wege: App aus dem App Store (folgt in Kürze) oder selbst bauen ·
+**Apple TV (tvOS 18), iPhone (iOS 18), iPad (iPadOS 18) und Mac (macOS 15)**, von einem kleinen Server zu Hause
+(Raspberry Pi oder Linux). Quelloffen, ohne Konto und Abo. Apps: [cinevia-apple](https://github.com/cinevia-app/cinevia-apple). Drei Wege: App aus dem App Store (folgt in Kürze) oder selbst bauen ·
 [Server installieren](https://github.com/cinevia-app/cinevia/blob/main/docs/installation.md) ·
 von deinem KI-Assistenten einrichten lassen ([cinevia-setup](https://github.com/cinevia-app/cinevia-setup)).
 Hilfe: [Support-Seite](https://juergenkoller.software/cinevia/support/) · [Website](https://cinevia-app.github.io).

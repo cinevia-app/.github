@@ -18,9 +18,7 @@ No account, no subscription, no tracking. Open source under Apache-2.0. Speaks M
 [Website](https://cinevia-app.github.io) · [Support](https://juergenkoller.software/en/cinevia/support/) ·
 [Discussions](https://github.com/cinevia-app/cinevia/discussions) · [Deutsch](#deutsch)
 
-<!-- APP-STORE-BADGE: ab 24.12.2026 einkommentieren (offizielles Apple-Badge, Link auf die App)
 <a href="https://apps.apple.com/app/id6846833034"><img src="https://raw.githubusercontent.com/cinevia-app/.github/main/assets/app-store-badge-en.svg" height="54" alt="Download on the App Store"></a>
-APP-STORE-BADGE -->
 
 <img src="https://raw.githubusercontent.com/cinevia-app/.github/main/assets/geraete.jpg" width="820" alt="Cinevia on Apple TV, Mac, iPad and iPhone (demo mode, invented titles)">
 
@@ -30,7 +28,7 @@ APP-STORE-BADGE -->
 
 | Way | How |
 |---|---|
-| **1 · Get the app** | Cinevia in the App Store: 4.99 €, one purchase for Apple TV, iPhone, iPad and Mac, no subscription. *Coming soon.* <!-- APP-STORE-LINK: https://apps.apple.com/app/id6846833034, ab 24.12.2026 eintragen --> Or [build it yourself](https://github.com/cinevia-app/cinevia-apple#build-it-yourself) with Xcode. |
+| **1 · Get the app** | Cinevia in the App Store: 4.99 €, one purchase for Apple TV, iPhone, iPad and Mac, no subscription. [Get it in the App Store](https://apps.apple.com/app/id6846833034) (Apple TV, iPhone and iPad; the Mac app is in review). Or [build it yourself](https://github.com/cinevia-app/cinevia-apple#build-it-yourself) with Xcode. |
 | **2 · Install the server** | One script on Raspberry Pi OS, Debian or Ubuntu (arm64/amd64), or Docker: [quick start](https://github.com/cinevia-app/cinevia#quick-start). Step by step for people: [set up the server](https://juergenkoller.software/en/cinevia/support/#server), [pair a device](https://juergenkoller.software/en/cinevia/support/#koppeln). |
 | **3 · Let your assistant do it** | `claude mcp add cinevia-setup -- npx -y github:cinevia-app/cinevia-setup`, then *"Install Cinevia on my Raspberry Pi."* [cinevia-setup](https://github.com/cinevia-app/cinevia-setup) checks, installs (dry run first) and pairs; the server itself speaks MCP ([how](https://github.com/cinevia-app/cinevia/blob/main/docs/mcp-getting-started.md)). Without an assistant everything works just the same. |
 
